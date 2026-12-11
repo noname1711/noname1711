@@ -30,24 +30,13 @@ Here are some ideas to get you started:
 # 🏅 Certifications
 
 <div align="center">
-
   <a href="https://ewskills.com/certificate/EWS-WK8A8-VG822">
     <img src="./embedded-c-certificate.png" width="650" alt="Embedded C Programming Certificate"/>
   </a>
-
   <h3>Embedded C Programming</h3>
-
-  <p>
-    <b>Issued by:</b> EWSkills<br>
-    <b>Issued:</b> December 11, 2026<br>
-    <b>Credential ID:</b> EWS-WK8A8-VG822<br>
-    <b>Expiration:</b> No expiry
-  </p>
-
   <a href="https://ewskills.com/certificate/EWS-WK8A8-VG822">
     <img src="https://img.shields.io/badge/Verify_Certificate-007C83?style=for-the-badge&logo=checkmarx&logoColor=white"/>
   </a>
-
 </div>
 
 ---
