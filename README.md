@@ -32,7 +32,7 @@ Here are some ideas to get you started:
 <div align="center">
 
   <a href="https://ewskills.com/certificate/EWS-WK8A8-VG822">
-    <img src="./embedded-c-certificate.webp" width="650" alt="Embedded C Programming Certificate"/>
+    <img src="./embedded-c-certificate.png" width="650" alt="Embedded C Programming Certificate"/>
   </a>
 
   <h3>Embedded C Programming</h3>
